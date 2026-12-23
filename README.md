@@ -36,6 +36,8 @@ d’aucun des deux.
 ```bash
 npm install
 npm test
+npm run test:browser
 npm run typecheck
 npm run build
+npm run audit
 ```
