@@ -1,0 +1,11 @@
+.jsu-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--jsu-icon-size, 1.5rem);
+  min-width: var(--jsu-icon-size, 1.5rem);
+  height: var(--jsu-icon-size, 1.5rem);
+  font-size: calc(var(--jsu-icon-size, 1.5rem) * 0.85);
+  line-height: 1;
+}

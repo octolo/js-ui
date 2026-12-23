@@ -1,0 +1,68 @@
+{
+  "name": "@octolo/js-ui",
+  "version": "0.1.0",
+  "description": "Shared UI foundation: appearance tokens, colors, icons and layout primitives.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/octolo/js-ui.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./browser.js": "./browser/js-ui.js",
+    "./base.css": "./src/base.css",
+    "./layout.css": "./src/layout.css",
+    "./icon.css": "./src/icon.css",
+    "./style.css": "./src/style.css",
+    "./themes/default.css": "./src/themes/default.css",
+    "./themes/glass.css": "./src/themes/glass.css",
+    "./tokens.css": "./src/tokens.css",
+    "./prefix-css.js": "./scripts/prefix-css.js"
+  },
+  "files": [
+    "dist",
+    "browser",
+    "src/base.css",
+    "src/layout.css",
+    "src/icon.css",
+    "src/style.css",
+    "src/tokens.css",
+    "src/themes",
+    "scripts/prefix-css.js"
+  ],
+  "keywords": [
+    "ui",
+    "layout",
+    "theme",
+    "icons",
+    "vanilla",
+    "typescript"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "node scripts/build-browser.js",
+    "lint": "biome lint .",
+    "lint:complexity": "biome lint src scripts test --config-path=biome.audit.json --only=complexity/noExcessiveCognitiveComplexity",
+    "typecheck": "tsc -p tsconfig.typecheck.json --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.js",
+    "pack:check": "npm pack --dry-run",
+    "audit": "node scripts/audit.js"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}

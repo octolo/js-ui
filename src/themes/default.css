@@ -1,0 +1,16 @@
+:root,
+[data-jsu-theme="default"] {
+  --jsu-radius: 0.25rem;
+  --jsu-border-width: 1px;
+  --jsu-icon-size: 1.5rem;
+}
+
+[data-jsu-size="small"] {
+  --jsu-radius: 0.15rem;
+  --jsu-icon-size: 1.25rem;
+}
+
+[data-jsu-size="large"] {
+  --jsu-radius: 0.35rem;
+  --jsu-icon-size: 1.75rem;
+}

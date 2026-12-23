@@ -1,0 +1,15 @@
+:root {
+  --jsu-radius: 0.25rem;
+  --jsu-radius-small: 0.15rem;
+  --jsu-radius-large: 0.35rem;
+  --jsu-radius-glass: 0.75rem;
+  --jsu-border-width: 1px;
+  --jsu-icon-size: 1.5rem;
+  --jsu-icon-size-small: 1.25rem;
+  --jsu-icon-size-large: 1.75rem;
+  --jsu-bg-blur: 18px;
+  --jsu-bg-saturate: 1.8;
+  --jsu-glass-bg-alpha: 48%;
+  --jsu-glass-border-alpha: 62%;
+  --jsu-glass-hover-alpha: 8%;
+}

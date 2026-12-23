@@ -1,0 +1,8 @@
+[data-jsu-theme="glass"] {
+  --jsu-radius: 0.75rem;
+  --jsu-bg-blur: 18px;
+  --jsu-glass-bg-alpha: 48%;
+  --jsu-glass-border-alpha: 62%;
+  --jsu-glass-hover-alpha: 8%;
+  --jsu-bg-saturate: 1.8;
+}

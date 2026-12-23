@@ -1,0 +1,40 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "vcs": { "enabled": false, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": [
+      "src/**",
+      "test/**",
+      "scripts/**",
+      "!**/dist",
+      "!**/browser",
+      "!**/node_modules"
+    ]
+  },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "correctness": {
+        "noUnusedImports": "error",
+        "noUnusedVariables": "error",
+        "noUnusedFunctionParameters": "off",
+        "noUnusedPrivateClassMembers": "off",
+        "noVoidTypeReturn": "off"
+      },
+      "style": {
+        "noDescendingSpecificity": "off"
+      },
+      "suspicious": {
+        "noDoubleEquals": "error",
+        "noConfusingVoidType": "off",
+        "noExplicitAny": "error",
+        "noControlCharactersInRegex": "off",
+        "noUnsafeDeclarationMerging": "off",
+        "noAssignInExpressions": "off"
+      }
+    }
+  }
+}
