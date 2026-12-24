@@ -1,6 +1,6 @@
 {
   "name": "@octolo/js-ui",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Shared UI foundation: appearance tokens, colors, icons and layout primitives.",
   "repository": {
     "type": "git",
