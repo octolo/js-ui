@@ -29,6 +29,7 @@ describe("js-ui", () => {
     assert.throws(() => api.createSemanticColors("red"), /hexadecimal color/);
     assert.equal(api.isValidRadius("0.25rem"), true);
     assert.equal(api.isValidRadius("12"), false);
+    assert.deepEqual(api.pixelColor([9, 105, 218, 255]), [9, 105, 218]);
   });
 
   it("prefixes shared CSS and splices marked product copies", () => {

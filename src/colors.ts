@@ -60,6 +60,94 @@ export function toHex(color: RGB): string {
   return `#${color.map((component) => component.toString(16).padStart(2, "0")).join("")}`;
 }
 
+export function pixelColor(pixel: ArrayLike<number>): RGB {
+  const red = pixel[0];
+  const green = pixel[1];
+  const blue = pixel[2];
+  if (red === undefined || green === undefined || blue === undefined) {
+    throw new Error("Unable to read color pixel");
+  }
+  return [red, green, blue];
+}
+
+function canvasContext(): CanvasRenderingContext2D {
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = 1;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("Unable to calculate colors");
+  return context;
+}
+
+export function sampleResolvedColor(
+  color: string,
+  background = "#ffffff"
+): RGB {
+  const context = canvasContext();
+  context.fillStyle = background;
+  context.fillRect(0, 0, 1, 1);
+  context.fillStyle = color;
+  context.fillRect(0, 0, 1, 1);
+  return pixelColor(context.getImageData(0, 0, 1, 1).data);
+}
+
+function sampleResolvedChannels(color: string): RGB {
+  const context = canvasContext();
+  context.clearRect(0, 0, 1, 1);
+  context.fillStyle = color;
+  context.fillRect(0, 0, 1, 1);
+  return pixelColor(context.getImageData(0, 0, 1, 1).data);
+}
+
+export function sampleCssColor(
+  color: string,
+  host: HTMLElement = document.body
+): RGB {
+  const sample = host.ownerDocument.createElement("span");
+  sample.style.color = color;
+  host.append(sample);
+  const resolved = getComputedStyle(sample).color;
+  sample.remove();
+  return sampleResolvedChannels(resolved);
+}
+
+export function sampleCssBackground(
+  color: string,
+  host: HTMLElement,
+  backdrop = "#ffffff"
+): RGB {
+  const sample = host.ownerDocument.createElement("span");
+  sample.style.backgroundColor = color;
+  host.append(sample);
+  const resolved = getComputedStyle(sample).backgroundColor;
+  sample.remove();
+  return sampleResolvedColor(resolved, backdrop);
+}
+
+export function sampleAncestorBackground(
+  color: string,
+  host: HTMLElement,
+  backdrop = "#ffffff"
+): RGB {
+  const context = canvasContext();
+  context.fillStyle = backdrop;
+  context.fillRect(0, 0, 1, 1);
+  const ancestors: HTMLElement[] = [];
+  for (let element: HTMLElement | null = host; element; element = element.parentElement) {
+    ancestors.push(element);
+  }
+  for (const element of ancestors.reverse()) {
+    context.fillStyle = getComputedStyle(element).backgroundColor;
+    context.fillRect(0, 0, 1, 1);
+  }
+  const sample = host.ownerDocument.createElement("span");
+  sample.style.color = color;
+  host.append(sample);
+  context.fillStyle = getComputedStyle(sample).color;
+  sample.remove();
+  context.fillRect(0, 0, 1, 1);
+  return pixelColor(context.getImageData(0, 0, 1, 1).data);
+}
+
 export function contrastingColor(color: RGB, background: RGB, minimum = 4.5): string {
   const black: RGB = [0, 0, 0];
   const white: RGB = [255, 255, 255];

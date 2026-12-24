@@ -22,7 +22,8 @@
     "./themes/default.css": "./src/themes/default.css",
     "./themes/glass.css": "./src/themes/glass.css",
     "./tokens.css": "./src/tokens.css",
-    "./prefix-css.js": "./scripts/prefix-css.js"
+    "./prefix-css.js": "./scripts/prefix-css.js",
+    "./playwright-darwin.js": "./scripts/playwright-darwin.js"
   },
   "files": [
     "dist",
@@ -33,7 +34,8 @@
     "src/style.css",
     "src/tokens.css",
     "src/themes",
-    "scripts/prefix-css.js"
+    "scripts/prefix-css.js",
+    "scripts/playwright-darwin.js"
   ],
   "keywords": [
     "ui",

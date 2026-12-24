@@ -11,8 +11,13 @@ export {
   generatedPaletteBackground,
   mixColor,
   parseHexColor,
+  pixelColor,
   readHexColor,
   relativeLuminance,
+  sampleAncestorBackground,
+  sampleCssBackground,
+  sampleCssColor,
+  sampleResolvedColor,
   toHex
 } from "./colors.ts";
 export {
