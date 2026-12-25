@@ -1,0 +1,42 @@
+/* Secondary Octolo theme: navy surfaces and accents from #273583. */
+[data-jsu-theme="octolo-secondary"] {
+  --jsu-theme-surface: #f5f6fb;
+  --jsu-theme-text: var(--jsu-octolo-secondary);
+  --jsu-theme-muted: #5c6799;
+  --jsu-theme-border: #c4cae3;
+  --jsu-theme-subtle: #e8ebf6;
+  --jsu-theme-accent: var(--jsu-octolo-secondary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-jsu-theme="octolo-secondary"]:not([data-jsu-color-scheme="light"]) {
+    --jsu-theme-surface: #171e45;
+    --jsu-theme-text: #eef1fb;
+    --jsu-theme-muted: #b4bddc;
+    --jsu-theme-border: #3a4680;
+    --jsu-theme-subtle: #222a5c;
+    --jsu-theme-accent: #8b9ae6;
+    --jsu-theme-accent-text: #121833;
+  }
+}
+
+[data-jsu-theme="octolo-secondary"][data-jsu-color-scheme="light"] {
+  --jsu-theme-surface: #f5f6fb;
+  --jsu-theme-text: var(--jsu-octolo-secondary);
+  --jsu-theme-muted: #5c6799;
+  --jsu-theme-border: #c4cae3;
+  --jsu-theme-subtle: #e8ebf6;
+  --jsu-theme-accent: var(--jsu-octolo-secondary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-secondary);
+}
+
+[data-jsu-theme="octolo-secondary"][data-jsu-color-scheme="dark"] {
+  --jsu-theme-surface: #171e45;
+  --jsu-theme-text: #eef1fb;
+  --jsu-theme-muted: #b4bddc;
+  --jsu-theme-border: #3a4680;
+  --jsu-theme-subtle: #222a5c;
+  --jsu-theme-accent: #8b9ae6;
+  --jsu-theme-accent-text: #121833;
+}

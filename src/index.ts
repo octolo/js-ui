@@ -38,6 +38,7 @@ export {
   destroyContent
 } from "./layout.ts";
 export { escapeHtml } from "./text.ts";
+export { isUiTheme, uiThemes } from "./types.ts";
 export type {
   AppearanceOptions,
   LayoutBorder,

@@ -27,6 +27,17 @@ describe("js-ui", () => {
     assert.equal(api.createSemanticColors("#ffffff").info, "#0969DA");
     assert.equal(api.createSemanticColors("#111111").info, "#79C0FF");
     assert.throws(() => api.createSemanticColors("red"), /hexadecimal color/);
+    assert.equal(api.isUiTheme("octolo"), true);
+    assert.equal(api.isUiTheme("octolo-primary"), true);
+    assert.equal(api.isUiTheme("frost"), false);
+    assert.deepEqual([...api.uiThemes], [
+      "none",
+      "default",
+      "glass",
+      "octolo",
+      "octolo-primary",
+      "octolo-secondary"
+    ]);
     assert.equal(api.isValidRadius("0.25rem"), true);
     assert.equal(api.isValidRadius("12"), false);
     assert.deepEqual(api.pixelColor([9, 105, 218, 255]), [9, 105, 218]);

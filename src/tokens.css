@@ -12,4 +12,8 @@
   --jsu-glass-bg-alpha: 48%;
   --jsu-glass-border-alpha: 62%;
   --jsu-glass-hover-alpha: 8%;
+  --jsu-octolo-primary: #69dfa4;
+  --jsu-octolo-secondary: #273583;
+  --jsu-octolo-on-primary: #143528;
+  --jsu-octolo-on-secondary: #ffffff;
 }

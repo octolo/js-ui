@@ -1,0 +1,42 @@
+/* Primary Octolo theme: mint surfaces and accents from #69dfa4. */
+[data-jsu-theme="octolo-primary"] {
+  --jsu-theme-surface: #f3fcf8;
+  --jsu-theme-text: #145233;
+  --jsu-theme-muted: #3d7a5c;
+  --jsu-theme-border: #b7e6cf;
+  --jsu-theme-subtle: #e4f8ee;
+  --jsu-theme-accent: var(--jsu-octolo-primary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-jsu-theme="octolo-primary"]:not([data-jsu-color-scheme="light"]) {
+    --jsu-theme-surface: #10281d;
+    --jsu-theme-text: #e7f8ef;
+    --jsu-theme-muted: #9dccb4;
+    --jsu-theme-border: #2d6a4c;
+    --jsu-theme-subtle: #163526;
+    --jsu-theme-accent: var(--jsu-octolo-primary);
+    --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+  }
+}
+
+[data-jsu-theme="octolo-primary"][data-jsu-color-scheme="light"] {
+  --jsu-theme-surface: #f3fcf8;
+  --jsu-theme-text: #145233;
+  --jsu-theme-muted: #3d7a5c;
+  --jsu-theme-border: #b7e6cf;
+  --jsu-theme-subtle: #e4f8ee;
+  --jsu-theme-accent: var(--jsu-octolo-primary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+}
+
+[data-jsu-theme="octolo-primary"][data-jsu-color-scheme="dark"] {
+  --jsu-theme-surface: #10281d;
+  --jsu-theme-text: #e7f8ef;
+  --jsu-theme-muted: #9dccb4;
+  --jsu-theme-border: #2d6a4c;
+  --jsu-theme-subtle: #163526;
+  --jsu-theme-accent: var(--jsu-octolo-primary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+}

@@ -21,6 +21,9 @@
     "./style.css": "./src/style.css",
     "./themes/default.css": "./src/themes/default.css",
     "./themes/glass.css": "./src/themes/glass.css",
+    "./themes/octolo.css": "./src/themes/octolo.css",
+    "./themes/octolo-primary.css": "./src/themes/octolo-primary.css",
+    "./themes/octolo-secondary.css": "./src/themes/octolo-secondary.css",
     "./tokens.css": "./src/tokens.css",
     "./prefix-css.js": "./scripts/prefix-css.js",
     "./playwright-darwin.js": "./scripts/playwright-darwin.js"

@@ -1,0 +1,53 @@
+/* Octolo structure: softer radius than default, shared by the color aliases. */
+[data-jsu-theme="octolo"],
+[data-jsu-theme="octolo-primary"],
+[data-jsu-theme="octolo-secondary"] {
+  --jsu-radius: 0.7rem;
+  --jsu-radius-small: 0.45rem;
+  --jsu-radius-large: 0.9rem;
+  --jsu-border-width: 1px;
+  --jsu-icon-size: 1.5rem;
+}
+
+/* Principal Octolo theme: primary mint surfaces with secondary navy text. */
+[data-jsu-theme="octolo"] {
+  --jsu-theme-surface: var(--jsu-octolo-primary);
+  --jsu-theme-text: var(--jsu-octolo-secondary);
+  --jsu-theme-muted: #2f4a78;
+  --jsu-theme-border: #3d8f78;
+  --jsu-theme-subtle: #8ae6b8;
+  --jsu-theme-accent: var(--jsu-octolo-secondary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-jsu-theme="octolo"]:not([data-jsu-color-scheme="light"]) {
+    --jsu-theme-surface: var(--jsu-octolo-secondary);
+    --jsu-theme-text: var(--jsu-octolo-primary);
+    --jsu-theme-muted: #9ee8c4;
+    --jsu-theme-border: #4e5d9c;
+    --jsu-theme-subtle: #323f8c;
+    --jsu-theme-accent: var(--jsu-octolo-primary);
+    --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+  }
+}
+
+[data-jsu-theme="octolo"][data-jsu-color-scheme="light"] {
+  --jsu-theme-surface: var(--jsu-octolo-primary);
+  --jsu-theme-text: var(--jsu-octolo-secondary);
+  --jsu-theme-muted: #2f4a78;
+  --jsu-theme-border: #3d8f78;
+  --jsu-theme-subtle: #8ae6b8;
+  --jsu-theme-accent: var(--jsu-octolo-secondary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-secondary);
+}
+
+[data-jsu-theme="octolo"][data-jsu-color-scheme="dark"] {
+  --jsu-theme-surface: var(--jsu-octolo-secondary);
+  --jsu-theme-text: var(--jsu-octolo-primary);
+  --jsu-theme-muted: #9ee8c4;
+  --jsu-theme-border: #4e5d9c;
+  --jsu-theme-subtle: #323f8c;
+  --jsu-theme-accent: var(--jsu-octolo-primary);
+  --jsu-theme-accent-text: var(--jsu-octolo-on-primary);
+}

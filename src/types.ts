@@ -1,4 +1,16 @@
-export type UiTheme = "none" | "default" | "glass";
+export const uiThemes = [
+  "none",
+  "default",
+  "glass",
+  "octolo",
+  "octolo-primary",
+  "octolo-secondary"
+] as const;
+export type UiTheme = (typeof uiThemes)[number];
+
+export function isUiTheme(value: unknown): value is UiTheme {
+  return typeof value === "string" && (uiThemes as readonly string[]).includes(value);
+}
 export type UiSize = "small" | "normal" | "large";
 export type UiColorScheme = "auto" | "light" | "dark";
 export type LayoutBorder = "top" | "right" | "bottom" | "left" | "all";
